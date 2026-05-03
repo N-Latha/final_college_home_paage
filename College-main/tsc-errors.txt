@@ -1,0 +1,1 @@
+src/components/home/HighlightsSection.tsx(4,29): error TS2307: Cannot find module '../../components/AnimatedCounter' or its corresponding type declarations.
